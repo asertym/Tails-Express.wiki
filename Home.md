@@ -14,6 +14,15 @@ For general questions about Tails Express, check out GitHub [Discussions](https:
 
 Anyone is welcome to contribute. If you decide to get involved, please take a moment and check out the pinned discussions.
 
+## Getting Started
+
+You can get Tails Express by any of the following methods:
+
+1. Clone the repository
+2. Download an archive of the [latest release](https://github.com/asertym/Tails-Express/releases).
+
+Follow the **Installation** steps (also found in the README file)
+
 ## Sponsors
 
 The best you could do to support me and the project is to share it with others! The more the merrier! If you really like my idea then you could [buy me a beer! 🍺](https://buymeacoffee.com/asertym)
