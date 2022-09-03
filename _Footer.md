@@ -1,1 +1,0 @@
-## Next: [Commands](https://github.com/asertym/Tails-Express/wiki/Commands)
