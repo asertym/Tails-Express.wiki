@@ -21,7 +21,7 @@ You can get Tails Express by any of the following methods:
 1. Clone the repository
 2. Download an archive of the [latest release](https://github.com/asertym/Tails-Express/releases).
 
-Follow the **Installation** steps (also found in the README file)
+Follow the **[Installation](https://github.com/asertym/Tails-Express/wiki/Installation)** steps (also found in the README file)
 
 ## Sponsors
 
